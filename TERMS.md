@@ -1,16 +1,16 @@
 # VaultLedger — Terms of Service
 
-**Effective:** 2026-06-10 · **Applies to:** the `vaultledger.app` website, the VaultLedger account portal, and the VaultLedger account/licensing service (together, the "**Service**")
+**Effective:** 2026-11-22
 
 > **Canonical version:** <https://vaultledger.app/legal/terms>. This file is a synced copy.
 >
-> The VaultLedger **desktop application** is licensed separately under the [End User License Agreement](./LICENSE-EULA.md). These Terms govern the website and the online account/licensing service; the EULA governs the installed software.
+> These Terms govern the `vaultledger.app` website, the VaultLedger account portal, and the VaultLedger account/licensing service (together, the "Service"). The VaultLedger **desktop application** is licensed separately under the [End User License Agreement](./LICENSE-EULA.md).
 
 These Terms of Service (these "**Terms**") are a binding agreement between you and the operator of VaultLedger ("**we**", "**us**", or "**VaultLedger**"). By creating an account, signing in, redeeming a license key, or otherwise using the Service, you agree to these Terms and to the [Privacy Policy](./PRIVACY.md). If you do not agree, do not use the Service.
 
 ## 1. The Service
 
-The Service provides account management, license issuance and verification, and device-session management for the VaultLedger desktop application, plus the public marketing website. The Service is currently operated as a **closed beta**: access is by invitation, and features, availability, and eligibility may change at any time.
+The Service provides account management, license issuance and verification, and management of the running instances of the VaultLedger desktop application, plus the public marketing website and its waitlist. The Service is currently operated as a **closed beta**: access is by invitation, and features, availability, and eligibility may change at any time.
 
 ## 2. Eligibility
 
@@ -21,14 +21,14 @@ You must be at least 13 years old (or older where required by the law of your ju
 - Provide accurate information when creating an account and keep it current.
 - You are responsible for safeguarding your sign-in credentials and for all activity that occurs under your account.
 - Notify us promptly at the contact address below if you believe your account has been compromised.
-- We may suspend or terminate accounts that violate these Terms, abuse the Service, or pose a security risk — with or without notice during the closed beta.
+- We may suspend or terminate accounts that violate these Terms, abuse the Service, or pose a security risk — with or without notice during the closed beta. While an account is suspended, the desktop app may stop working until the suspension is lifted; the portal shows the reason.
 
 ## 4. License keys and the beta program
 
 - Beta licenses are issued at our sole discretion (currently via a role in the project Discord) and are **personal to you**.
-- You may not sell, rent, share, or transfer a license key or beta access, or help anyone bypass the license gate or the per-license device cap.
+- You may not sell, rent, share, or transfer a license key or beta access, or help anyone bypass the license gate or the limit on how many instances your licenses allow to run at once.
 - Beta licenses are revocable at any time, for any reason, with or without notice. The closed-beta program itself may be paused or ended at any time.
-- A license entitles you to use the desktop application under the EULA on a limited number of devices; you can manage your active devices in the account portal.
+- Your licenses together set how many instances of the desktop application may run at the same time, on any machines you use; you may install it on as many machines as you like. The account portal shows what is running and lets you reset an instance.
 
 ## 5. Acceptable use
 
@@ -71,15 +71,15 @@ These Terms are governed by the laws of the jurisdiction in which the operator o
 
 ## 13. Changes to these Terms
 
-We may revise these Terms as the Service evolves. Material changes will be announced in the beta Discord and reflected at the canonical URL above with a new effective date. Continued use of the Service after revised Terms take effect constitutes acceptance.
+We may revise these Terms as the Service evolves. Material changes will be announced in the beta Discord and reflected on this page with a new effective date. Continued use of the Service after revised Terms take effect constitutes acceptance.
 
 ## 14. Miscellaneous
 
-- **Entire agreement.** These Terms, the Privacy Policy, and (for the desktop application) the EULA are the entire agreement between you and us regarding the Service.
+- **Entire agreement.** These Terms, the [Privacy Policy](./PRIVACY.md), and (for the desktop application) the [EULA](./LICENSE-EULA.md) are the entire agreement between you and us regarding the Service.
 - **Severability.** If any provision is held unenforceable, the remaining provisions remain in effect.
 - **No waiver.** Failure to enforce any provision is not a waiver.
 - **Assignment.** You may not assign these Terms; we may.
 
 ## Contact
 
-Questions about these Terms: **vaultledger.app@gmail.com**
+Questions about these Terms: <support@vaultledger.app>
