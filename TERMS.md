@@ -1,6 +1,6 @@
 # VaultLedger — Terms of Service
 
-**Effective:** 2026-11-22
+**Effective:** 2026-12-09
 
 > **Canonical version:** <https://vaultledger.app/legal/terms>. This file is a synced copy.
 >
@@ -10,7 +10,7 @@ These Terms of Service (these "**Terms**") are a binding agreement between you a
 
 ## 1. The Service
 
-The Service provides account management, license issuance and verification, and management of the running instances of the VaultLedger desktop application, plus the public marketing website and its waitlist. The Service is currently operated as a **closed beta**: access is by invitation, and features, availability, and eligibility may change at any time.
+The Service provides account management, license issuance and verification, and management of the running instances of the VaultLedger desktop application, plus the public marketing website. The Service is currently operated as a **closed beta**: access is by invitation, and features, availability, and eligibility may change at any time.
 
 ## 2. Eligibility
 

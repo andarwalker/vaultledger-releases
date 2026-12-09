@@ -1,6 +1,6 @@
 # VaultLedger Closed-Beta End-User License Agreement
 
-**Version:** 0.1.1 · **Effective:** 2026-11-22
+**Version:** 0.1.1 · **Effective:** 2026-12-09
 
 > **Canonical version:** <https://vaultledger.app/legal/eula>. This file is a synced copy.
 >

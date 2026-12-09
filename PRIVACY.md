@@ -1,6 +1,6 @@
 # VaultLedger — Privacy Policy
 
-**Effective:** 2026-11-22
+**Effective:** 2026-12-09
 
 > **Canonical version:** <https://vaultledger.app/legal/privacy>. This file is a synced copy.
 >
@@ -69,17 +69,6 @@ If you create an account or sign in at `vaultledger.app`:
 - **Administrative logs:** actions taken by VaultLedger admins (e.g. issuing or revoking a license) are recorded in an audit log that references the affected account.
 - **Ban list:** if an account is banned, a normalised copy of its email address (lowercased, without plus-addressing) is kept so that new license keys are not issued to it.
 
-## Waitlist
-
-If you join the waitlist on `vaultledger.app`, we store:
-
-- The email address you entered, and a lowercased copy of it used to spot a second sign-up.
-- Which form you used (for example the home page or the pricing page).
-- The time you joined.
-- A random token, stored only as a hash, that lets the link in the confirmation email remove you from the list.
-
-We use the address only to email you when access opens and to send the confirmation email. We do not store your IP address, browser details or anything else with it, and we do not sell or share it; the emails go out through the mail service named under Third parties. To be removed, use the link in the confirmation email or email <privacy@vaultledger.app>. We keep the entry until you remove it or we close the waitlist.
-
 ## Discord community
 
 The closed beta is run through a Discord server. Our Discord bot stores server-management data tied to Discord IDs — role mappings (including the beta role used for license issuance), moderation actions, and support tickets. Anything you post in Discord is also governed by Discord's own terms and privacy policy.
@@ -114,7 +103,7 @@ The app has no third-party analytics, no advertising trackers, no telemetry SDKs
 - Your configured IMAP server — for email sync.
 - Retailer websites (Target, etc.) — for opt-in price-monitor checks. These calls happen from your device, not from our server.
 
-Our servers are hosted on Railway (API), Neon (database), and Vercel (website). The emails we send (license keys with their activation links, license revocations, password resets, password-change notices, desktop sign-in notices and waitlist confirmations) go out through Google's mail service, and mail you send to our support and privacy addresses is received through Mailgun. These providers process data on our behalf.
+Our servers are hosted on Railway (API), Neon (database), and Vercel (website). The emails we send (license keys with their activation links, license revocations, password resets, password-change notices and desktop sign-in notices) go out through Google's mail service, and mail you send to our support and privacy addresses is received through Mailgun. These providers process data on our behalf.
 
 ## Data retention
 
@@ -124,7 +113,6 @@ Our servers are hosted on Railway (API), Neon (database), and Vercel (website). 
 - **Password-reset tokens:** stored only as a hash; a reset link works once, for 30 minutes.
 - **Crash reports:** deleted 90 days after they are received.
 - **Administrative audit log:** entries are deleted after 365 days, except the records of a ban, which are kept for as long as the ban stands, together with the ban list entry described above.
-- **Waitlist entries:** kept until you remove yours or we close the waitlist.
 
 ## Your controls
 
@@ -132,7 +120,6 @@ Our servers are hosted on Railway (API), Neon (database), and Vercel (website). 
 - **Disconnect an email account:** Emails → Mailboxes → remove the mailbox. The local cache for that account is also removed.
 - **Erase local data:** Settings → Data → reset. Returns the app to first-run state.
 - **Sign out devices:** the account portal at `vaultledger.app` lists your active devices and running instances and lets you sign out or reset them.
-- **Leave the waitlist:** use the link in the confirmation email, or email <privacy@vaultledger.app>.
 - **Delete your account or data:** email us (address below) and we will delete your account, license, device, and crash-report records, subject to any records we must keep for abuse prevention.
 
 ## Children
