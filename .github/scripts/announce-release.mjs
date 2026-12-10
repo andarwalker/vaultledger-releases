@@ -95,7 +95,7 @@ const embed = {
   description: truncateDescription(release.body, release.html_url),
   color: BRAND_COLOR,
   fields,
-  footer: { text: 'VaultLedger updates on next launch, or use Settings → About → Check for updates.' },
+  footer: { text: 'VaultLedger updates on next launch, or check for updates in Settings.' },
   timestamp: release.published_at ?? new Date().toISOString(),
 };
 
