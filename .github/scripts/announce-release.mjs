@@ -39,8 +39,8 @@ function findAsset(predicate) {
 }
 
 const lower = (s) => s.toLowerCase();
-const winMsi =
-  findAsset((n) => /_x64.*\.msi$/i.test(n)) ?? findAsset((n) => lower(n).endsWith('.msi'));
+const winSetup =
+  findAsset((n) => /_x64-setup\.exe$/i.test(n)) ?? findAsset((n) => /-setup\.exe$/i.test(n));
 const macArm = findAsset((n) => /(aarch64|arm64).*\.dmg$/i.test(n));
 const macIntel = findAsset((n) => /(x64|x86_64).*\.dmg$/i.test(n));
 const linuxAppImage = findAsset((n) => lower(n).endsWith('.appimage'));
@@ -58,10 +58,10 @@ function truncateDescription(body, htmlUrl) {
 
 const fields = [];
 
-if (winMsi) {
+if (winSetup) {
   fields.push({
     name: 'Windows',
-    value: `[Installer (.msi)](${winMsi.browser_download_url})`,
+    value: `[Installer (.exe)](${winSetup.browser_download_url})`,
     inline: true,
   });
 }
@@ -95,7 +95,7 @@ const embed = {
   description: truncateDescription(release.body, release.html_url),
   color: BRAND_COLOR,
   fields,
-  footer: { text: 'VaultLedger updates on next launch, or check Settings → Updates.' },
+  footer: { text: 'VaultLedger updates on next launch, or check for updates in Settings.' },
   timestamp: release.published_at ?? new Date().toISOString(),
 };
 

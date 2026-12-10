@@ -8,9 +8,9 @@ The application source lives in a private repository. Binaries are published her
 
 Closed beta builds are distributed by invitation through the project Discord. If you are an invited tester, the install steps are in the tester README you received with your invite. In short:
 
-- **Windows:** download the `.msi` from the latest release on this repo and run it. SmartScreen will warn about an unsigned installer — click **More info → Run anyway**.
+- **Windows:** download the `_x64-setup.exe` from the latest release on this repo and run it. SmartScreen will warn about an unsigned installer — click **More info → Run anyway**.
 - **macOS (14+):** download the matching `.dmg` (`aarch64` for Apple Silicon, `x64` for Intel), drag `VaultLedger.app` to **Applications**, then right-click → **Open** to bypass Gatekeeper on first launch. If that still gets blocked, run `xattr -d com.apple.quarantine /Applications/VaultLedger.app` in Terminal.
-- **Linux:** the `.AppImage` and `.deb` are published for completeness; Linux is not part of the supported beta surface yet.
+- **Linux:** there is no Linux build yet; Linux is not part of the beta.
 
 After install, log in with the Discord account that received the beta role. The app updates itself on launch when a new release is published here.
 
